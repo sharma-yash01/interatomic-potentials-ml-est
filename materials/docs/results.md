@@ -33,6 +33,8 @@ The fine-tuned baseline has lower energy and stress RMSE in all twelve configura
 
 Physical improvements are mixed: fine tuning brings the lattice constant and C11 closer to the selected PBEsol references, while the bulk modulus and C12 move farther away. Both expansion coefficients exceed the experimental interval mean.
 
+References: lattice and bulk modulus [[5]](../REFERENCES.md#ref-5); elastic constants [[6]](../REFERENCES.md#ref-6); thermal expansion [[7]](../REFERENCES.md#ref-7).
+
 ## Molecular dynamics
 
 Both baselines completed 100 ps NVE at 300 and 1,000 K, with mean Si–C coordination approximately four.
@@ -46,7 +48,7 @@ Both baselines completed 100 ps NVE at 300 and 1,000 K, with mean Si–C coordin
 
 ![Six defect-energy comparisons for both baselines and published PBE calculations.](../results/figures/defect-energy-comparisons.png)
 
-The table uses the 1,000-atom pristine host. Reference values are the specified PBE combinations from TGAP v1 Table 4; model training uses PBEsol. Nominal labels identify starting structures, and final relaxed identities must be checked.
+The table uses the 1,000-atom pristine host. Reference values are the specified PBE combinations from TGAP v1 Table 4; model training uses PBEsol. [[3]](../REFERENCES.md#ref-3) Nominal labels identify starting structures, and final relaxed identities must be checked.
 
 | Energy combination (eV) | Scratch | Fine tuned | PBE reference |
 | --- | ---: | ---: | ---: |

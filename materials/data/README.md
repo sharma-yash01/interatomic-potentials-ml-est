@@ -2,7 +2,7 @@
 
 [Study overview](../README.md) · [Methods](../docs/methods.md)
 
-The public [Stojanović et al. dataset](https://doi.org/10.5286/edata/973) provides Quantum ESPRESSO/PBEsol reference energies, forces and stresses for SiC. Multiatom structures contain **2–288 atoms**, covering crystalline and disordered configurations associated with six polytypes: **2H, 3C, 4H, 6H, 8H and 9R**.
+The public [Stojanović et al. dataset](https://doi.org/10.5286/edata/973) provides Quantum ESPRESSO/PBEsol reference energies, forces and stresses for SiC. [[5]](../REFERENCES.md#ref-5) Multiatom structures contain **2–288 atoms**, covering crystalline and disordered configurations associated with six polytypes: **2H, 3C, 4H, 6H, 8H and 9R**.
 
 ## Fixed partitions
 

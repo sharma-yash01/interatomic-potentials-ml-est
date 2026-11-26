@@ -6,13 +6,13 @@
 
 The materials objective is to improve a SiC potential relative to the baseline models, focusing on defect energetics. Prediction benchmarks and physical calculations measure the resulting model behavior.
 
-SiC polytypes share chemical composition but differ in layer stacking. We use the public Stojanović et al. dataset, containing Quantum ESPRESSO/PBEsol energies, atomic forces and stresses for crystalline and disordered configurations associated with 2H, 3C, 4H, 6H, 8H and 9R SiC. Multiatom configurations contain 2–288 atoms. Physical tests focus on cubic 3C-SiC.
+SiC polytypes share chemical composition but differ in layer stacking. We use the public Stojanović et al. dataset, containing Quantum ESPRESSO/PBEsol energies, atomic forces and stresses for crystalline and disordered configurations associated with 2H, 3C, 4H, 6H, 8H and 9R SiC. Multiatom configurations contain 2–288 atoms. Physical tests focus on cubic 3C-SiC. [[5]](../REFERENCES.md#ref-5)
 
 The fixed partitions contain 8,716 multiatom training configurations plus two isolated-atom energy references, 1,252 validation configurations and 2,557 benchmark configurations. [Dataset details](../data/README.md)
 
 ## MACE baselines
 
-MACE uses an equivariant atomistic network to predict total energy. Forces are energy derivatives with respect to atomic positions; stresses follow from deformation derivatives. We compare random initialization with full-parameter fine tuning of MACE-MP-0b2 medium. [MACE paper](https://arxiv.org/abs/2206.07697)
+MACE uses an equivariant atomistic network to predict total energy. Forces are energy derivatives with respect to atomic positions; stresses follow from deformation derivatives. We compare random initialization with full-parameter fine tuning of MACE-MP-0b2 medium. [[4]](../REFERENCES.md#ref-4)
 
 | Setting | From scratch | Fine tuning |
 | --- | --- | --- |
@@ -44,14 +44,20 @@ Both models are scored on the same 2,557 configurations using float64 inference.
 | Thermal expansion | NPT at 1 bar and 293.15, 573.15, 873.15 and 1,273.15 K; two velocity seeds per temperature; 10 ps equilibration + 40 ps production | Lattice expansion and sampling variation |
 | Neutral defects | 23 starting configurations in 216-, 512- and 1,000-atom pristine hosts | Relaxed structures, relative defect energies, binding and cell-size sensitivity |
 
-LAMMPS integrates the constant-volume MD tests using energies, forces and virials supplied by MACE through its ASE calculator. A 100-step comparison checks agreement with ASE integration. Static relaxation, elasticity and constant-pressure thermal sampling use ASE directly.
+LAMMPS integrates the constant-volume MD tests using energies, forces and virials supplied by MACE through its ASE calculator. A 100-step comparison checks agreement with ASE integration. Static relaxation, elasticity and constant-pressure thermal sampling use ASE directly. [[9]](../REFERENCES.md#ref-9), [[10]](../REFERENCES.md#ref-10)
 
 The 216-atom starting crystal repeats the source dataset's eight-atom 3C unit cell 3×3×3, followed by relaxation with each potential. Defect configurations derive from the TGAP dataset, with the local defect displacement embedded once in each host size. Defect relaxation uses a 0.001 eV/Å force tolerance, with 0.0001 eV/Å checks in the smallest host. Final structures are inspected for changes in defect identity.
 
+### Defect structures
+
+![Pristine SiC and local atomic environments around two vacancies and a carbon antisite.](../results/figures/sic-defect-environments.png)
+
+*Local views of the pristine crystal and defect starting geometries. Gold: silicon; blue: carbon. Defect coordinates derive from the TGAP structure dataset. [[3]](../REFERENCES.md#ref-3)*
+
 ## Literature comparisons
 
-Lattice and bulk-modulus references are PBEsol calculations from the training study. Elastic constants use independent raw PBEsol values from Pizzagalli. Mean thermal expansion is compared with the Li–Bradt experimental result over 20–1,000 °C.
+Lattice and bulk-modulus references are PBEsol calculations from the training study. [[5]](../REFERENCES.md#ref-5) Elastic constants use independent raw PBEsol values from Pizzagalli. [[6]](../REFERENCES.md#ref-6) Mean thermal expansion is compared with the Li–Bradt experimental result over 20–1,000 °C. [[7]](../REFERENCES.md#ref-7)
 
-Defect comparisons use PBE values from TGAP v1, Table 4. Balanced energy combinations cancel elemental chemical potentials, while PBE/PBEsol method differences remain. Antisite and Frenkel sums describe separated defects; divacancy binding compares bound and separated vacancies.
+Defect comparisons use PBE values from TGAP v1, Table 4. [[3]](../REFERENCES.md#ref-3) Balanced energy combinations cancel elemental chemical potentials, while PBE/PBEsol method differences remain. Antisite and Frenkel sums describe separated defects; divacancy binding compares bound and separated vacancies.
 
 [Scientific references](../REFERENCES.md)
