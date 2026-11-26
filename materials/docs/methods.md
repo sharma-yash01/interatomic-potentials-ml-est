@@ -50,6 +50,8 @@ The 216-atom starting crystal repeats the source dataset's eight-atom 3C unit ce
 
 ### Defect structures
 
+[Illustrated defect types and notation](defects.md)
+
 ![Pristine SiC and local atomic environments around two vacancies and a carbon antisite.](../results/figures/sic-defect-environments.png)
 
 *Local views of the pristine crystal and defect starting geometries. Gold: silicon; blue: carbon. Defect coordinates derive from the TGAP structure dataset. [[3]](../REFERENCES.md#ref-3)*

@@ -40,6 +40,10 @@ The common training dataset contains PBEsol energies, forces and stresses for cr
 
 We relax vacancies, interstitials, antisites and vacancy clusters, examining defect energy differences, binding and stability ordering. Calculations use three host sizes to assess sensitivity to periodic images. [[3]](#ref-3)
 
+![Six schematic illustrations explaining vacancies, interstitials, antisites, divacancies, dumbbell interstitials and Frenkel pairs.](results/figures/sic-defect-types.png)
+
+[Defect types, notation and actual atomic structures](docs/defects.md)
+
 ![Six defect-energy comparisons for the scratch-trained and fine-tuned SiC baselines against published PBE calculations.](results/figures/defect-energy-comparisons.png)
 
 *Results use 1,000-atom pristine hosts. The published defect references use PBE, while our models are trained on PBEsol data; this method difference remains part of the comparison. [[3]](#ref-3)*
@@ -61,9 +65,9 @@ Both baselines complete the 100 ps MD tests while retaining approximately fourfo
 
 ## Molecular dynamics visualization
 
-https://github.com/user-attachments/assets/7d907e99-7343-403c-b1bb-ef4ea36ae29f
+https://github.com/user-attachments/assets/4b531551-0490-4aa1-9572-d15a3cf59e3c
 
-*216-atom 3C-SiC at 300 K using the scratch-trained MACE potential. The movie shows the 10 ps NVE trajectory.*
+*216-atom 3C-SiC at 300 K using the scratch-trained MACE potential. The 10 ps NVE trajectory is synchronized with its measured temperature.*
 
 ## Further details
 

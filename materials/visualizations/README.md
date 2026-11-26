@@ -1,10 +1,12 @@
 # Example trajectory
 
-This visualization comes from the scratch baseline's 216-atom 3C-SiC short NVE run at 300 K: 10 ps, following 5 ps NVT equilibration, with a 0.5 fs integration timestep.
+The movie pairs the atomic trajectory with its measured temperature, synchronized frame by frame.
 
-https://github.com/user-attachments/assets/7d907e99-7343-403c-b1bb-ef4ea36ae29f
+The scratch-trained potential simulates 216-atom 3C-SiC after preparation at 300 K: 10 ps, following 5 ps NVT equilibration, with a 0.5 fs integration timestep.
 
-- [Video preview](scratch-300K-short-nve.mp4)
+https://github.com/user-attachments/assets/4b531551-0490-4aa1-9572-d15a3cf59e3c
+
+- [Movie with temperature trace](scratch-300K-temperature.mp4)
 - [OVITO-readable sampled trajectory](scratch-300K-sampled.xyz): 11 original saved frames, every 1 ps from 0 to 10 ps
 - [Thermodynamic history](scratch-300K-short-nve-thermodynamics.csv)
 
