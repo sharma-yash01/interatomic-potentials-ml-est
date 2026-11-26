@@ -44,7 +44,7 @@ We relax vacancies, interstitials, antisites and vacancy clusters, examining def
 
 *Results use 1,000-atom pristine hosts. The published defect references use PBE, while our models are trained on PBEsol data; this method difference remains part of the comparison. [[3]](#ref-3)*
 
-The baselines show property-dependent differences from the literature values. For example, divacancy binding is 2.640 eV for scratch and 1.406 eV for fine tuning, compared with the published 4.590 eV. [[3]](#ref-3) These measurements give concrete targets for assessing changes to the potential.
+The baselines show property-dependent differences from the literature values. For example, divacancy binding is 2.640 eV for scratch and 1.406 eV for fine tuning, compared with the published 4.590 eV. [[3]](#ref-3) These measurements give concrete targets for assessing changes to the potential. A closer reference for the individual silicon vacancy is available from Herrero et al., using Quantum ESPRESSO/PBEsol. [[11]](#ref-11) The six energy combinations shown above use the broader TGAP reference set. [[3]](#ref-3)
 
 ## Additional model evaluation
 
@@ -91,6 +91,10 @@ Both baselines complete the 100 ps MD tests while retaining approximately fourfo
 
 **[5]** Stojanović et al. (2026). SiC polytypes and melting. [Paper](https://arxiv.org/abs/2606.00403v1) · [Reference dataset](https://doi.org/10.5286/edata/973).
 
-[Additional physical-property and simulation references](REFERENCES.md)
+<a id="ref-11"></a>
+
+**[11]** Herrero et al. (2026). Silicon vacancies in cubic SiC. [Paper, v1](https://arxiv.org/abs/2608.12967v1).
+
+[Full reference list, including physical properties and additional defect comparisons](REFERENCES.md)
 
 <sub>Materials calculations and baseline analysis: Daniela Dantas Quintana.</sub>

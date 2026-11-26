@@ -61,6 +61,16 @@ The table uses the 1,000-atom pristine host. Reference values are the specified 
 
 Individual formation energies are retained in the [relaxation table](../results/defect-relaxations.csv), including blank values when elemental references did not pass convergence. The balanced combinations above remain available without those reference contributions.
 
+### Defect reference coverage
+
+| Reference | DFT method | Relevant quantities |
+| --- | --- | --- |
+| TGAP [[3]](../REFERENCES.md#ref-3) | PBE | The six defect energy combinations plotted above |
+| Herrero et al. [[11]](../REFERENCES.md#ref-11) | Quantum ESPRESSO/PBEsol | Individual neutral silicon-vacancy formation energy, 216-atom pristine host |
+| Chen et al. [[12]](../REFERENCES.md#ref-12) | VASP/PAW/PBE-D3 | Independent intrinsic Si/C point-defect comparisons in Table 2 |
+
+Herrero et al. is the closer code/functional match for the silicon vacancy. Its Si-rich DFT formation energies are 7.99 eV for the C3v structure and 8.08 eV for the Td structure. These are individual vacancy energies, distinct from the energy sums, gaps and binding energy in the figure. Structural and atomic-reservoir conventions must be matched for that comparison. [[11]](../REFERENCES.md#ref-11)
+
 ## Interpretation
 
 Fine tuning reduces energy and stress prediction errors but produces mixed changes in elastic properties and defect energetics. Both potentials sustain stable bulk MD under the tested conditions, while thermal expansion and several defect quantities differ from the selected references. Prediction accuracy and physical-property agreement therefore provide complementary measures of potential quality.

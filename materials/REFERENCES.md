@@ -39,3 +39,12 @@
 <a id="ref-10"></a>
 
 **[10]** LAMMPS developers. [Python interface](https://docs.lammps.org/Python_module.html), [external force interface](https://docs.lammps.org/fix_external.html) and [NVE/NVT integration](https://docs.lammps.org/fix_nh.html).
+
+
+<a id="ref-11"></a>
+
+**[11]** Herrero, Hernández and Herrero-Saboya (2026). *Elastic properties of cubic silicon carbide with Si vacancies.* [Paper, v1](https://arxiv.org/abs/2608.12967v1). Its neutral silicon-vacancy DFT calculations use Quantum ESPRESSO/PBEsol; its tight-binding calculations are reported separately.
+
+<a id="ref-12"></a>
+
+**[12]** Chen et al. (2018). *Ab initio study of the stability of intrinsic and extrinsic Ag point defects in 3C-SiC.* [DOI 10.1016/j.jnucmat.2018.08.053](https://doi.org/10.1016/j.jnucmat.2018.08.053). [Author-hosted paper](https://qpeng.org/publication/pdf/Peng_2018_JNM_SiC_Ag_formation.pdf). Table 2 includes intrinsic Si/C defects; the method is VASP/PAW/PBE-D3.

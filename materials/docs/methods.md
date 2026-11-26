@@ -61,3 +61,5 @@ Lattice and bulk-modulus references are PBEsol calculations from the training st
 Defect comparisons use PBE values from TGAP v1, Table 4. [[3]](../REFERENCES.md#ref-3) Balanced energy combinations cancel elemental chemical potentials, while PBE/PBEsol method differences remain. Antisite and Frenkel sums describe separated defects; divacancy binding compares bound and separated vacancies.
 
 [Scientific references](../REFERENCES.md)
+
+For individual neutral silicon vacancies, Herrero et al. supplies a closer Quantum ESPRESSO/PBEsol reference. Chen et al. supplies an additional intrinsic-defect comparison using PBE-D3. These sources complement the broader TGAP PBE reference set. [[11]](../REFERENCES.md#ref-11), [[12]](../REFERENCES.md#ref-12)
