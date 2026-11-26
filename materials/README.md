@@ -65,7 +65,7 @@ Both baselines complete the 100 ps MD tests while retaining approximately fourfo
 
 ## Molecular dynamics visualization
 
-https://github.com/user-attachments/assets/0542e890-c069-4ec6-8cd1-e39d9e13263d
+https://github.com/user-attachments/assets/cadabf50-8d2d-415a-9d14-1a68d18fb8ee
 
 *216-atom 3C-SiC at 300 K using the scratch-trained MACE potential. The 10 ps NVE trajectory is synchronized with its measured temperature.*
 
