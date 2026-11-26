@@ -61,9 +61,9 @@ Both baselines complete the 100 ps MD tests while retaining approximately fourfo
 
 ## Molecular dynamics visualization
 
-[![216-atom 3C-SiC crystal simulated with the scratch-trained MACE potential.](visualizations/scratch-300K-first-frame.png)](visualizations/scratch-300K-short-nve.mp4)
+https://github.com/user-attachments/assets/7d907e99-7343-403c-b1bb-ef4ea36ae29f
 
-[Watch the 10 ps trajectory](visualizations/scratch-300K-short-nve.mp4) · [Visualization details](visualizations/README.md)
+*216-atom 3C-SiC at 300 K using the scratch-trained MACE potential. The movie shows the 10 ps NVE trajectory.*
 
 ## Further details
 

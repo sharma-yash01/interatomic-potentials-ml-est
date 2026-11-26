@@ -2,7 +2,7 @@
 
 This visualization comes from the scratch baseline's 216-atom 3C-SiC short NVE run at 300 K: 10 ps, following 5 ps NVT equilibration, with a 0.5 fs integration timestep.
 
-![First frame of the scratch SiC baseline trajectory.](scratch-300K-first-frame.png)
+https://github.com/user-attachments/assets/7d907e99-7343-403c-b1bb-ef4ea36ae29f
 
 - [Video preview](scratch-300K-short-nve.mp4)
 - [OVITO-readable sampled trajectory](scratch-300K-sampled.xyz): 11 original saved frames, every 1 ps from 0 to 10 ps
