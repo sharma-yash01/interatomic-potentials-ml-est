@@ -14,6 +14,8 @@ We compare the scratch-trained and fine-tuned MACE baselines on prediction accur
 | Force MAE (eV/Å) | 0.0716 | 0.0723 |
 | Stress RMSE (meV/Å³) | 3.631 | 1.945 |
 
+![Energy, force and stress prediction errors for the two baselines.](../results/figures/baseline-prediction-errors.png)
+
 The fine-tuned baseline has lower energy and stress RMSE in all twelve configuration groups. Overall force errors are similar, with group-dependent differences.
 
 ![Force RMSE is much higher in disordered than in most crystalline configuration groups.](../results/figures/force-errors-by-group.png)
@@ -41,6 +43,8 @@ Both baselines completed 100 ps NVE at 300 and 1,000 K, with mean Si–C coordin
 | 1,000 K | 0.02198 | 0.01994 |
 
 ## Defect comparisons
+
+![Six defect-energy comparisons for both baselines and published PBE calculations.](../results/figures/defect-energy-comparisons.png)
 
 The table uses the 1,000-atom pristine host. Reference values are the specified PBE combinations from TGAP v1 Table 4; model training uses PBEsol. Nominal labels identify starting structures, and final relaxed identities must be checked.
 

@@ -4,6 +4,8 @@
 
 ## Material and reference data
 
+The materials objective is to improve a SiC potential relative to the baseline models, focusing on defect energetics. Prediction benchmarks and physical calculations measure the resulting model behavior.
+
 SiC polytypes share chemical composition but differ in layer stacking. We use the public Stojanović et al. dataset, containing Quantum ESPRESSO/PBEsol energies, atomic forces and stresses for crystalline and disordered configurations associated with 2H, 3C, 4H, 6H, 8H and 9R SiC. Multiatom configurations contain 2–288 atoms. Physical tests focus on cubic 3C-SiC.
 
 The fixed partitions contain 8,716 multiatom training configurations plus two isolated-atom energy references, 1,252 validation configurations and 2,557 benchmark configurations. [Dataset details](../data/README.md)
