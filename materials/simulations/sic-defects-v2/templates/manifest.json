@@ -1,0 +1,494 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.17182227",
+  "source_sha256": "071463f8584b12cd505231ccf00ceb6000885f37484fbd8d006092a3eb931500",
+  "paper": "https://arxiv.org/html/2510.06966v1",
+  "table": "Table 4",
+  "source_level": "VASP/PBE",
+  "our_model_training_level": "Quantum ESPRESSO/PBEsol",
+  "comparison_policy": "Published Table 4 energies are context only; different functional, code and possibly defect cell/settings. They do not define a matched PBEsol accuracy score.",
+  "templates": [
+    {
+      "id": "V_C",
+      "path": "simulations/sic-defects-v2/templates/V_C.xyz",
+      "sha256": "b3d2dc693f887d4b013b0a95af1e39425e6ab5f98d5c3c47e5a0361a91f584ef",
+      "source_index": 1850,
+      "source_config_type": "vacancy",
+      "source_sub_config": "sC_rat0.03_distMax0.01",
+      "source_atoms": 215,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 107
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": -1
+      },
+      "source_DFT_total_eV": -1606.69824408,
+      "literature_formation_energy_eV_PBE": 4.2,
+      "literature_state": "stable"
+    },
+    {
+      "id": "V_Si",
+      "path": "simulations/sic-defects-v2/templates/V_Si.xyz",
+      "sha256": "43fa7068f3813772c665dc4e5d592145a7e16ce3cd1d3b3b34a399b85c121fc6",
+      "source_index": 1892,
+      "source_config_type": "vacancy",
+      "source_sub_config": "sSi_rat0.03_distMax0.01",
+      "source_atoms": 215,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 107,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": -1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1606.36636886,
+      "literature_formation_energy_eV_PBE": 7.72,
+      "literature_state": "stable"
+    },
+    {
+      "id": "D_vac",
+      "path": "simulations/sic-defects-v2/templates/D_vac.xyz",
+      "sha256": "2212c02a2e6e8f63c2ce3fdb0164b04b5a4b05c84850d09e3d107ff75ed89076",
+      "source_index": 1934,
+      "source_config_type": "divacancy",
+      "source_sub_config": "atSi_rat0.07",
+      "source_atoms": 214,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 107,
+        "C": 107
+      },
+      "delta_atoms": {
+        "Si": -1,
+        "C": -1
+      },
+      "source_DFT_total_eV": -1565.15188047,
+      "literature_formation_energy_eV_PBE": 7.33,
+      "literature_state": "stable"
+    },
+    {
+      "id": "T_vac_Si",
+      "path": "simulations/sic-defects-v2/templates/T_vac_Si.xyz",
+      "sha256": "dd19646e44612fcd79bf4c35b84daf96e103bc9f0b26b9f392b68035d1d63cb6",
+      "source_index": 2034,
+      "source_config_type": "trivacancy",
+      "source_sub_config": "atSi_rat0.07",
+      "source_atoms": 213,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 107,
+        "C": 106
+      },
+      "delta_atoms": {
+        "Si": -1,
+        "C": -2
+      },
+      "source_DFT_total_eV": -1555.64566663,
+      "literature_formation_energy_eV_PBE": 7.7,
+      "literature_state": "stable"
+    },
+    {
+      "id": "T_vac_C",
+      "path": "simulations/sic-defects-v2/templates/T_vac_C.xyz",
+      "sha256": "8e762eb61e3327625b735162b16a3cdb5a145eb8575fc38cfa72d332fc5b447a",
+      "source_index": 2053,
+      "source_config_type": "trivacancy",
+      "source_sub_config": "atC_rat0.07",
+      "source_atoms": 213,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 106,
+        "C": 107
+      },
+      "delta_atoms": {
+        "Si": -2,
+        "C": -1
+      },
+      "source_DFT_total_eV": -1557.46488481,
+      "literature_formation_energy_eV_PBE": 13.1,
+      "literature_state": "stable"
+    },
+    {
+      "id": "Si_C",
+      "path": "simulations/sic-defects-v2/templates/Si_C.xyz",
+      "sha256": "a5388ef1c48bfb8ea6ec313733e01f4b7de9bdbe3e0e54c78a44a4066c46fd27",
+      "source_index": 2194,
+      "source_config_type": "antisite",
+      "source_sub_config": "SiC_rat0.02",
+      "source_atoms": 64,
+      "source_repeat": 2,
+      "source_counts": {
+        "Si": 33,
+        "C": 31
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": -1
+      },
+      "source_DFT_total_eV": -468.89089068,
+      "literature_formation_energy_eV_PBE": 3.33,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_Si",
+      "path": "simulations/sic-defects-v2/templates/C_Si.xyz",
+      "sha256": "36698f805213db0d7b95d161c08837e6e2aee5b0305112d3449ae81dcfa60c3a",
+      "source_index": 2325,
+      "source_config_type": "antisite",
+      "source_sub_config": "CSi_rat0.03_distMax0.02",
+      "source_atoms": 216,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 107,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": -1,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1611.2038134,
+      "literature_formation_energy_eV_PBE": 3.94,
+      "literature_state": "stable"
+    },
+    {
+      "id": "Si_TSi",
+      "path": "simulations/sic-defects-v2/templates/Si_TSi.xyz",
+      "sha256": "d15399be601ac2fd927661c1f035ac004a9e954f799b527ea9221093cb324eca",
+      "source_index": 2336,
+      "source_config_type": "interstitial",
+      "source_sub_config": "SiTSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1598.03654035,
+      "literature_formation_energy_eV_PBE": 10.21,
+      "literature_state": "stable"
+    },
+    {
+      "id": "Si_TC",
+      "path": "simulations/sic-defects-v2/templates/Si_TC.xyz",
+      "sha256": "51b3b9e43c959e31b71373d8e015f5c5c922e34c2cfe0dbbb86721323af8af83",
+      "source_index": 2350,
+      "source_config_type": "interstitial",
+      "source_sub_config": "SiTC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1600.81445366,
+      "literature_formation_energy_eV_PBE": 8.46,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_TSi",
+      "path": "simulations/sic-defects-v2/templates/C_TSi.xyz",
+      "sha256": "fdaa700578b509e21de1078ee624edbec06c9b03a1bd28b5979b1f30322cbfd0",
+      "source_index": 2364,
+      "source_config_type": "interstitial",
+      "source_sub_config": "CTSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1608.8703751,
+      "literature_formation_energy_eV_PBE": 9.96,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_TC",
+      "path": "simulations/sic-defects-v2/templates/C_TC.xyz",
+      "sha256": "5937ade2e77f81e644e5a77bdaa34ca6a3dc26d7beb06502a6e685780889b8b0",
+      "source_index": 2378,
+      "source_config_type": "interstitial",
+      "source_sub_config": "CTC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1607.42444532,
+      "literature_formation_energy_eV_PBE": 10.96,
+      "literature_state": "stable"
+    },
+    {
+      "id": "H_Si",
+      "path": "simulations/sic-defects-v2/templates/H_Si.xyz",
+      "sha256": "c7b35a1396286815486d7d58e89413eb9b2d1fd438c325f9fc789bff6f156880",
+      "source_index": 2392,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si-Hex-front_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1592.8182959,
+      "literature_formation_energy_eV_PBE": null,
+      "literature_state": "transforms_or_additional_start"
+    },
+    {
+      "id": "H_C",
+      "path": "simulations/sic-defects-v2/templates/H_C.xyz",
+      "sha256": "f0e46bc179f7ade39e2a65497874d047a6ef89fa184f673bfd1a2d177ac6dc49",
+      "source_index": 2406,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C-Hex-front_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1604.92412471,
+      "literature_formation_energy_eV_PBE": 9.27,
+      "literature_state": "stable"
+    },
+    {
+      "id": "H_Si_alternative_start",
+      "path": "simulations/sic-defects-v2/templates/H_Si_alternative_start.xyz",
+      "sha256": "4e759c5c6a0fe728314f4f32cfc0b399f974d67bb2f97c1cea84fb5467d21835",
+      "source_index": 2420,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si-Hex-bc_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1596.6365463,
+      "literature_formation_energy_eV_PBE": null,
+      "literature_state": "transforms_or_additional_start"
+    },
+    {
+      "id": "H_C_alternative_start",
+      "path": "simulations/sic-defects-v2/templates/H_C_alternative_start.xyz",
+      "sha256": "181668f53988a8c834a3732f99f03dbf95bc0ee18b203bc934798de3a8bbb650",
+      "source_index": 2434,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C-Hex-bc_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1605.8681409,
+      "literature_formation_energy_eV_PBE": null,
+      "literature_state": "transforms_or_additional_start"
+    },
+    {
+      "id": "Si_i_Si_100",
+      "path": "simulations/sic-defects-v2/templates/Si_i_Si_100.xyz",
+      "sha256": "dfa1b3db128d66195e01bf0154a88dab4a0c6b7afa57d8039134a020c7fbabcf",
+      "source_index": 2448,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si_100_atSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1595.45904802,
+      "literature_formation_energy_eV_PBE": 9.54,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_i_Si_100",
+      "path": "simulations/sic-defects-v2/templates/C_i_Si_100.xyz",
+      "sha256": "fe1a0595444cf270b24fe86849347d1e21afd541c8e3d750b03a34313956a78c",
+      "source_index": 2462,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C_100_atSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1604.84239618,
+      "literature_formation_energy_eV_PBE": 7.6,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_i_Si_110",
+      "path": "simulations/sic-defects-v2/templates/C_i_Si_110.xyz",
+      "sha256": "9af526c6759b271aee3b470420842d4918a090a66ce4d7cad0052834f572aa58",
+      "source_index": 2476,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C_110_atSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1597.50064667,
+      "literature_formation_energy_eV_PBE": null,
+      "literature_state": "transforms_or_additional_start"
+    },
+    {
+      "id": "Si_i_C_100",
+      "path": "simulations/sic-defects-v2/templates/Si_i_C_100.xyz",
+      "sha256": "d742a7f3ac06c6844956b6bae8f9ab1950f347f8a936d7732ab7c749cd305263",
+      "source_index": 2490,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si_100_atC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1585.33212191,
+      "literature_formation_energy_eV_PBE": 10.2,
+      "literature_state": "stable"
+    },
+    {
+      "id": "C_i_C_100",
+      "path": "simulations/sic-defects-v2/templates/C_i_C_100.xyz",
+      "sha256": "5b47142d96691c54c038e63794d5f8a66b6f0c514b27ca02e3e962f5229c0a2f",
+      "source_index": 2504,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C_100_atC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1602.94947574,
+      "literature_formation_energy_eV_PBE": 6.79,
+      "literature_state": "stable"
+    },
+    {
+      "id": "Si_i_C_110",
+      "path": "simulations/sic-defects-v2/templates/Si_i_C_110.xyz",
+      "sha256": "b902644058726e55e1e129f9b2dbd866aa0134e098d054975b6b51acb282dba2",
+      "source_index": 2518,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si_110_atC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1578.93161639,
+      "literature_formation_energy_eV_PBE": null,
+      "literature_state": "transforms_or_additional_start"
+    },
+    {
+      "id": "C_i_C_110",
+      "path": "simulations/sic-defects-v2/templates/C_i_C_110.xyz",
+      "sha256": "db6526f4c58b29006da64d7558ce24d37d9f61513cd909d5a1b73d536cbe4cac",
+      "source_index": 2532,
+      "source_config_type": "interstitial",
+      "source_sub_config": "C_110_atC_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 108,
+        "C": 109
+      },
+      "delta_atoms": {
+        "Si": 0,
+        "C": 1
+      },
+      "source_DFT_total_eV": -1587.93245091,
+      "literature_formation_energy_eV_PBE": 7.14,
+      "literature_state": "stable"
+    },
+    {
+      "id": "Si_i_Si_110",
+      "path": "simulations/sic-defects-v2/templates/Si_i_Si_110.xyz",
+      "sha256": "24dbfed7d16075fb0fd5e11863781078c207bf1b1ebc88789bb3327b790f9278",
+      "source_index": 2546,
+      "source_config_type": "interstitial",
+      "source_sub_config": "Si_110_atSi_rat0.05",
+      "source_atoms": 217,
+      "source_repeat": 3,
+      "source_counts": {
+        "Si": 109,
+        "C": 108
+      },
+      "delta_atoms": {
+        "Si": 1,
+        "C": 0
+      },
+      "source_DFT_total_eV": -1585.83017431,
+      "literature_formation_energy_eV_PBE": 8.37,
+      "literature_state": "stable"
+    }
+  ]
+}

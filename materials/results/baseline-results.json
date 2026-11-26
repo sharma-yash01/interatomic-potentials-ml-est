@@ -1,0 +1,162 @@
+{
+  "scope": "Original saved scratch and fine-tuned baseline models; one training seed per route.",
+  "fixed_benchmark_configurations": 2557,
+  "models": {
+    "scratch": {
+      "path": "models/scratch.model",
+      "sha256": "66312539b9ec7d0f6f0d6925831b621477a9dcb4c0ef71073d30ef70ac8c2ce4",
+      "selected_epoch_index": 443,
+      "training_route": "scratch",
+      "initialization": "random",
+      "saved_configuration": "configs/mace/scratch-continuation-600.yaml"
+    },
+    "fine_tuning": {
+      "path": "models/fine_tuning.model",
+      "sha256": "1de0b1d7234ab81058002984e9256f09f55c22feec34a1ecb8a6df680469facc",
+      "selected_epoch_index": 1014,
+      "training_route": "fine_tuning",
+      "initialization": "MACE-MP-0b2 medium, full-parameter adaptation",
+      "saved_configuration": "configs/mace/finetuning-continuation-1200.yaml"
+    }
+  },
+  "prediction": [
+    {
+      "route": "scratch",
+      "energy_RMSE_meV_atom": 4.748402473297786,
+      "energy_MAE_meV_atom": 3.671819492017527,
+      "force_RMSE_eV_A": 0.1268880738521344,
+      "force_MAE_eV_A": 0.07161712965504853,
+      "stress_RMSE_meV_A3": 3.631437580718565,
+      "configurations": 2557
+    },
+    {
+      "route": "fine_tuning",
+      "energy_RMSE_meV_atom": 2.9443406078421317,
+      "energy_MAE_meV_atom": 2.19837834308067,
+      "force_RMSE_eV_A": 0.12739637295618486,
+      "force_MAE_eV_A": 0.07231628945156816,
+      "stress_RMSE_meV_A3": 1.9454025164250932,
+      "configurations": 2557
+    }
+  ],
+  "physical": [
+    {
+      "route": "scratch",
+      "lattice_A": 4.364393163620244,
+      "C11_GPa": 376.3755242256136,
+      "C12_GPa": 150.82069213120175,
+      "C44_GPa": 236.9474896508024,
+      "bulk_modulus_GPa": 226.0056361626724,
+      "mean_linear_expansion_per_K": 5.647384425931684e-06,
+      "expansion_sampling_sem_per_K": 4.8825576176193236e-08
+    },
+    {
+      "route": "fine_tuning",
+      "lattice_A": 4.359239755836226,
+      "C11_GPa": 385.2063911895807,
+      "C12_GPa": 152.03307773323516,
+      "C44_GPa": 237.08826197968585,
+      "bulk_modulus_GPa": 229.757515552017,
+      "mean_linear_expansion_per_K": 5.575304237581452e-06,
+      "expansion_sampling_sem_per_K": 4.3653201111129586e-08
+    }
+  ],
+  "md": [
+    {
+      "route": "scratch",
+      "case": "3c216-T300",
+      "check": "half-timestep",
+      "duration_ps": 10.0,
+      "timestep_fs": 0.25,
+      "maximum_energy_departure_meV_per_atom": 0.001910770544782281,
+      "absolute_energy_drift_meV_per_atom_per_ps": 1.0743481147746122e-05,
+      "mean_Si_C_coordination_2p3A": 4.0
+    },
+    {
+      "route": "scratch",
+      "case": "3c216-T300",
+      "check": "long-duration",
+      "duration_ps": 100.0,
+      "timestep_fs": 0.5,
+      "maximum_energy_departure_meV_per_atom": 0.007913888373877853,
+      "absolute_energy_drift_meV_per_atom_per_ps": 2.52241353800017e-06,
+      "mean_Si_C_coordination_2p3A": 4.0
+    },
+    {
+      "route": "scratch",
+      "case": "3c216-T1000",
+      "check": "half-timestep",
+      "duration_ps": 10.0,
+      "timestep_fs": 0.25,
+      "maximum_energy_departure_meV_per_atom": 0.004632923140889034,
+      "absolute_energy_drift_meV_per_atom_per_ps": 1.4603290475836727e-05,
+      "mean_Si_C_coordination_2p3A": 4.0
+    },
+    {
+      "route": "scratch",
+      "case": "3c216-T1000",
+      "check": "long-duration",
+      "duration_ps": 100.0,
+      "timestep_fs": 0.5,
+      "maximum_energy_departure_meV_per_atom": 0.02197796618565917,
+      "absolute_energy_drift_meV_per_atom_per_ps": 7.424809438751983e-06,
+      "mean_Si_C_coordination_2p3A": 3.999962981472227
+    },
+    {
+      "route": "fine_tuning",
+      "case": "3c216-T300",
+      "check": "half-timestep",
+      "duration_ps": 10.0,
+      "timestep_fs": 0.25,
+      "maximum_energy_departure_meV_per_atom": 0.002123865211615339,
+      "absolute_energy_drift_meV_per_atom_per_ps": 6.868115364531338e-06,
+      "mean_Si_C_coordination_2p3A": 4.0
+    },
+    {
+      "route": "fine_tuning",
+      "case": "3c216-T300",
+      "check": "long-duration",
+      "duration_ps": 100.0,
+      "timestep_fs": 0.5,
+      "maximum_energy_departure_meV_per_atom": 0.008495619695167989,
+      "absolute_energy_drift_meV_per_atom_per_ps": 1.1204954393368042e-06,
+      "mean_Si_C_coordination_2p3A": 4.0
+    },
+    {
+      "route": "fine_tuning",
+      "case": "3c216-T1000",
+      "check": "half-timestep",
+      "duration_ps": 10.0,
+      "timestep_fs": 0.25,
+      "maximum_energy_departure_meV_per_atom": 0.004675245203543454,
+      "absolute_energy_drift_meV_per_atom_per_ps": 2.450919007152165e-05,
+      "mean_Si_C_coordination_2p3A": 3.999953934033536
+    },
+    {
+      "route": "fine_tuning",
+      "case": "3c216-T1000",
+      "check": "long-duration",
+      "duration_ps": 100.0,
+      "timestep_fs": 0.5,
+      "maximum_energy_departure_meV_per_atom": 0.019942310027545318,
+      "absolute_energy_drift_meV_per_atom_per_ps": 9.297973226885028e-06,
+      "mean_Si_C_coordination_2p3A": 3.99994447220834
+    }
+  ],
+  "defect_comparison": "PBE reference combinations versus PBEsol-trained models; inspect final topology and reference conventions.",
+  "reference_values": {
+    "lattice_A": 4.358,
+    "C11_GPa": 390.9,
+    "C12_GPa": 138.0,
+    "C44_GPa": 243.4,
+    "bulk_modulus_GPa": 222.51,
+    "mean_linear_expansion_per_K": 4.45e-06
+  },
+  "software_record": {
+    "mace-torch": "0.3.16",
+    "torch": "2.8.0+cu126",
+    "ase": "3.29.0",
+    "numpy": "2.5.3",
+    "lammps": "2025.7.22.4.0"
+  }
+}

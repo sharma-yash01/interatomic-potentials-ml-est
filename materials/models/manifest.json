@@ -1,0 +1,26 @@
+{
+  "models": {
+    "scratch": {
+      "path": "models/scratch.model",
+      "sha256": "66312539b9ec7d0f6f0d6925831b621477a9dcb4c0ef71073d30ef70ac8c2ce4",
+      "selected_epoch_index": 443,
+      "training_route": "scratch",
+      "initialization": "random",
+      "saved_configuration": "configs/mace/scratch-continuation-600.yaml"
+    },
+    "fine_tuning": {
+      "path": "models/fine_tuning.model",
+      "sha256": "1de0b1d7234ab81058002984e9256f09f55c22feec34a1ecb8a6df680469facc",
+      "selected_epoch_index": 1014,
+      "training_route": "fine_tuning",
+      "initialization": "MACE-MP-0b2 medium, full-parameter adaptation",
+      "saved_configuration": "configs/mace/finetuning-continuation-1200.yaml"
+    }
+  },
+  "foundation": {
+    "path": "models/foundation/mace-mp-0b2-medium.model",
+    "url": "https://github.com/ACEsuit/mace-mp/releases/download/mace_mp_0b2/mace-medium-density-agnesi-stress.model",
+    "sha256": "a90be07c8aa6623c390fcc4653d3e319c4a356f8b4a53d323f96b2012d375caf",
+    "purpose": "Optional checkpoint for reproducing the fine-tuning training route; baseline exported potentials are already included."
+  }
+}

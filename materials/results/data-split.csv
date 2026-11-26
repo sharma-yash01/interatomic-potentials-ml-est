@@ -1,0 +1,13 @@
+configuration_group,train,validation,test,unique_configurations
+2H/crystalline,1277,183,366,1826
+2H/disordered,542,78,156,776
+3C/crystalline,2129,304,609,3042
+3C/disordered,1228,175,351,1754
+4H/crystalline,104,16,40,160
+4H/disordered,473,68,136,677
+6H/crystalline,68,12,42,122
+6H/disordered,396,56,113,565
+8H/crystalline,336,48,96,480
+8H/disordered,479,68,137,684
+9R/crystalline,1197,171,343,1711
+9R/disordered,487,73,168,728
