@@ -1,6 +1,8 @@
 # Baseline results
 
-These measurements belong to the two original saved models included in this module.
+We compare the scratch-trained and fine-tuned MACE baselines on prediction accuracy and physical properties of SiC.
+
+[Study overview](../README.md) · [Methods](methods.md)
 
 ## Prediction benchmark
 
@@ -53,6 +55,12 @@ The table uses the 1,000-atom pristine host. Reference values are the specified 
 
 Individual formation energies are retained in the [relaxation table](../results/defect-relaxations.csv), including blank values when elemental references did not pass convergence. The balanced combinations above remain available without those reference contributions.
 
-## Machine-readable evidence
+## Interpretation
 
-The [results directory](../results) includes overall/group metrics, both per-configuration prediction tables, physical and MD summaries, all three defect sizes, and the two model identities. Figures are regenerated from these committed tables. The results establish a measured baseline for subsequent methods; they do not demonstrate a completed computational extension.
+Fine tuning reduces energy and stress prediction errors but produces mixed changes in elastic properties and defect energetics. Both potentials sustain stable bulk MD under the tested conditions, while thermal expansion and several defect quantities differ from the selected references. Prediction accuracy and physical-property agreement therefore provide complementary measures of potential quality.
+
+## Result tables
+
+[Prediction summary](../results/prediction-summary.csv) · [Configuration-group errors](../results/prediction-by-group.csv) · [Physical properties](../results/physical-summary.csv) · [MD measurements](../results/md-summary.csv) · [Defect energy comparisons](../results/balanced-defects.csv) · [Defect relaxations](../results/defect-relaxations.csv)
+
+[Literature sources](../REFERENCES.md)

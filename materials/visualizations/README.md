@@ -8,4 +8,4 @@ This visualization comes from the scratch baseline's 216-atom 3C-SiC short NVE r
 - [OVITO-readable sampled trajectory](scratch-300K-sampled.xyz): 11 original saved frames, every 1 ps from 0 to 10 ps
 - [Thermodynamic history](scratch-300K-short-nve-thermodynamics.csv)
 
-The sampled XYZ preserves the original frame text. This is the short screening trajectory; the separate 100 ps measurements are reported in the baseline results.
+This is the 10 ps screening trajectory. The separate 100 ps stability measurements are reported in the [baseline results](../docs/results.md).
