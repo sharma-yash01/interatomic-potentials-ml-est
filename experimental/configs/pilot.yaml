@@ -1,0 +1,44 @@
+# Draft values are software examples, not baseline-derived scientific thresholds.
+status: draft
+version: sic-es-001
+parent: null
+registry: runs/registry
+hypothesis: ES reduces the independent validation error within the anchor limits.
+refutation: The paired validation interval excludes the minimum practical improvement.
+benchmark_revision: null
+model:
+  path: ../materials/models/fine_tuning.model
+  sha256: 1de0b1d7234ab81058002984e9256f09f55c22feec34a1ecb8a6df680469facc
+  device: cuda
+  dtype: float64
+data:
+  train: /scratch/REQUIRED/train.json
+  fitness: /scratch/REQUIRED/fitness.json
+  validation: /scratch/REQUIRED/validation.json
+duplicate_tolerance_angstrom: 0.001
+protocol:
+  task: efs
+  reference: QE-PBEsol
+budget:
+  wall_seconds: 300
+  gpus: 1
+parameters:
+  names: []  # Recover exact model parameter names before the freeze.
+  indices: []
+fitness:
+  failure_penalty: 1000000.0
+  terms:
+    energy_rmse: {scale: 0.01, weight: 1.0, maximum: 0.02}
+    force_rmse: {scale: 0.1, weight: 1.0, maximum: 0.2}
+    stress_rmse: {scale: 0.01, weight: 1.0, maximum: 0.02}
+# Add physics.structure_id, physics.elasticity and physics.md after protocol recovery.
+# Require elastic_rmse, md_drift and md_failure terms for a full pilot reward.
+es:
+  pairs: 8
+  generations: 2
+  sigma: 0.001
+  learning_rate: 0.001
+  normalization: standard_deviation
+  seed: 596
+  failure_penalty: 1000000.0
+  wall_seconds: 3600

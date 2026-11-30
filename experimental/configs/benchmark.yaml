@@ -1,0 +1,17 @@
+status: blocked
+upstream: https://github.com/janosh/matbench-discovery
+revision: null
+eligible_track: null
+contribution_review: unavailable
+required_elements: []
+datasets: []
+tasks:
+  discovery: {schema: null, metrics: null, reference_hull: official_DFT}
+  geometry: {schema: null, protocol: null}
+  phonons_thermal_conductivity: {schema: null, protocol: null}
+  md: {schema: null, protocol: null}
+  diatomic: {schema: null, protocol: null}
+units: null
+reference_conventions: null
+submission_checklist: []
+# A null field is a blocker. This file does not certify official compatibility.
